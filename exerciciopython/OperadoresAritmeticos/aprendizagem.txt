@@ -1,0 +1,152 @@
+Ao nomear variáveis ​​em Python, há algumas regras importantes que você deve ter em mente:
+
+Os nomes de variáveis ​​só podem começar com uma letra ou um sublinhado ( _), não com um número.
+Os nomes de variáveis ​​podem conter apenas caracteres alfanuméricos ( a-z, A-Z, 0-9) e sublinhados ( _).
+Os nomes de variáveis ​​diferenciam maiúsculas de minúsculas — age, Age, e AGEsão todos considerados únicos.
+Nomes de variáveis ​​não podem ser uma das palavras-chave reservadas do Python, como if, class, ou def.
+Se você quebrar qualquer uma dessas regras, seu programa Python lançará um SyntaxError:
+
+
+Por padrão, a função print() separa os argumentos com um espaço. No entanto, é possível alterar isso usando sep: 
+Python
+
+print("Banana", "Manga", "Morango")
+# Saída: Banana Manga Morango
+
+print("Banana", "Manga", "Morango", sep=", ")
+# Saída: Banana, Manga, Morango
+
+print("Dia", "Mês", "Ano", sep="-")
+# Saída: Dia-Mês-Ano
+
+
+# NÃO PODE FAZER EM UMA VARIAVEL
+123jhonatan - não iniciar com numero
+1@#$ - não iniciar com ou usar caracteres especias
+jhonantand de sousa- nao pode usar espaço
+and if else - não pode nomear uma variavel com uma palavra reservada
+
+#Como nomear uma variavel
+
+nome_completo = 'jhonatan de sousa'
+
+#Como nomear constantes
+PESO = 100 / letra maiuscula pra uma variavel de valor constante
+PESO_MAXIMO = 100
+
+# Nomear funções
+
+def desligar_computador()
+    print('desligando computador')
+
+# Como nomear classes - CamelCase
+class ComputadorGame: //segundo nome letra maiscula
+dollar = 5.25 # Decimal
+posso_entrar_na_sua_casa = False # Boleanos
+
+print(type(variavel)) // Descobrir o tipo de variavel
+
+# Concatenação de string
+primeiroNome = 'Ana'
+segundoNome = 'Maria'
+nomeCompleto = primeiroNome + segundoNome
+
+print(nomeCompleto)
+
+ nome completo = primeiroNome + ' ' + segundoNome #pra dar espaço pra strings
+
+Uma string tem um conjunto de métodos integrados, como:
+
+isalpha()para verificar se uma string contém apenas caracteres e não está vazia
+isalnum()para verificar se uma string contém caracteres ou dígitos e não está vazia
+isdecimal()para verificar se uma string contém dígitos e não está vazia
+lower()para obter uma versão minúscula de uma string
+islower()para verificar se uma string é minúscula
+upper()para obter uma versão maiúscula de uma string
+isupper()para verificar se uma string é maiúscula
+title()para obter uma versão maiúscula de uma string
+startsswith()para verificar se a string começa com uma substring específica
+endswith()para verificar se a string termina com uma substring específica
+replace()para substituir uma parte de uma string
+split()para dividir uma string em um separador de caracteres específico
+strip()para cortar o espaço em branco de uma string
+join()para acrescentar novas letras a uma string
+find()para encontrar a posição de uma substring
+ 
+Boleanos
+ == Usado pra compração
+
+
+ // Operadores Aritmeticos 
+adição +
+subtração -
+multiplicação *
+divisão /
+potencia ** ou pow( 4, 2) porem desse perde a ordem de Precedencia
+divisão inteira //
+ Resto da divisao %
+Raiz quadrada NUMERO ** (1/2) exemplo 25**(1/2)
+ == em python significa igual
+
+  exemplo: 5 + 2 == 7
+           5 - 2 == 3
+           5 * 2 == 10
+           5 / 2 == 2.5
+            5 ** 2 == 25 no mundo fora da programação seria 5²
+            5 // 2 == 2 é uma divisão inteira o que está antes da virgula
+            5 % 2 == 1 o que está depois da virgula
+  Ordem de Precedencia
+ 1 ()
+ 2 **
+ 3 * / // %   
+  4  +-
+O que se deve responder na equação por ordem de precidencia
+exemplo : 5 + 3 * 2 == 11
+          3 * 5 + 4 ** 2 == 31
+          3 * (5 + 4) ** 2 == 243 
+
+
+Estrutura de repetição(for and while)
+
+For - repetição de contagem
+
+sintaxe:
+for i in range(n):
+
+range(n): Gera a sequência de numeros 0,1,2.... n
+exemplo: for i in range(5): -> pra imprimir numeros de 0 a 4
+          print(i)
+
+          for i in range(5):
+          print(i+1) -> imprimir numeros de 0 a 5
+tradução: Para cada n em um raio de 1 a 5 sera repetido 5 z
+
+
+Conversor de Medidas
+
+As medidas são : km hm dam m cm mm 
+
+ Medida + float + input
+
+ centimentos = Medida * 100 #100 porque cada metro tem 1000 milimentro
+ milimetros = Medida * 1000
+
+  Tabuada
+
+número = int(input('digite um numero para voce poder visualizar a tabuada:  '))   
+print('{} x {} é = {}'.format(número,1, número*1))
+Assim sucessivamente pra outros numeros...
+
+#Como fazer calculo de porcetagem em python
+
+10*5/100-> 100 equivale a %(porcetagem)
+0.5
+1500*10/100
+150.0
+875*15/100
+131.25
+
+#MAIS UM ALGORITMO ENVOLVENDO PORCETAGEM
+Salario = float(input('Quanto o funcionario recebia?'))
+SalarioNovo = Salario + (Salario * 15 / 100)
+print('o funcionario recebia {:.2f}, com o acrescimo de 15% o funcionario recebe {:.2f}.'.format(Salario, Salarionovo))
